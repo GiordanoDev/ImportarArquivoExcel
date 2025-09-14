@@ -1,0 +1,12 @@
+/* public/style.css */
+body { font-family: sans-serif; background-color: #f4f4f9; color: #333; margin: 0; padding: 20px; }
+main { max-width: 800px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+h1, h2 { color: #0056b3; }
+form { margin-bottom: 20px; padding: 15px; border: 1px dashed #ccc; border-radius: 5px; }
+input[type="file"] { margin-bottom: 10px; }
+button { padding: 10px 15px; background-color: #0056b3; color: white; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background-color: #004494; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+thead { background-color: #0056b3; color: white; }
+tbody tr:nth-child(even) { background-color: #f2f2f2; }
